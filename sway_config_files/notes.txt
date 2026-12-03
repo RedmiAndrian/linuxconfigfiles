@@ -9,6 +9,7 @@ sudo apt install -y \
   waybar \
   wofi \
   kitty \
+  foot \
   mako-notifier \
   libnotify-bin \
   xdg-desktop-portal-wlr \
